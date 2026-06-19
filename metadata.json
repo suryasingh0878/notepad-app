@@ -1,0 +1,6 @@
+{
+  "name": "Pocket Diary",
+  "description": "A minimalist, beautifully designed pocket notepad diary featuring lined paper, simple page flipping controls, and automatic offline notes persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

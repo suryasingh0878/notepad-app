@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Shadow / Base Layer for Depth -->
+    <path
+        android:fillColor="#14000000"
+        android:pathData="M30,26 h48 a5,5 0 0 1 5,5 v54 a5,5 0 0 1 -5,5 h-48 a5,5 0 0 1 -5,-5 v-54 a5,5 0 0 1 5,-5 z" />
+
+    <!-- Main Leather Book Cover -->
+    <path
+        android:fillColor="#F4EAD4"
+        android:strokeColor="#C5A47E"
+        android:strokeWidth="1.5"
+        android:pathData="M28,24 h48 a5,5 0 0 1 5,5 v54 a5,5 0 0 1 -5,5 h-48 a5,5 0 0 1 -5,-5 v-54 a5,5 0 0 1 5,-5 z" />
+
+    <!-- Notepad Line Rulings inside Cover -->
+    <path
+        android:strokeColor="#A08C75"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M36,40 L68,40 M36,48 L68,48 M36,56 L68,56 M36,64 L68,64 M36,72 L68,72" />
+
+    <!-- Red Margin line of physical folder -->
+    <path
+        android:strokeColor="#FF837C"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:pathData="M42,32 L42,76" />
+
+    <!-- Spiral Binder Coils on the left edge of the cover -->
+    <path
+        android:strokeColor="#7F8C8D"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M20,30 C25,30 25,34 20,34 M20,40 C25,40 25,44 20,44 M20,50 C25,50 25,54 20,54 M20,60 C25,60 25,64 20,64 M20,70 C25,70 25,74 20,74" />
+</vector>
